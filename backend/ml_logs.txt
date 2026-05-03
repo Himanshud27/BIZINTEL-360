@@ -1,0 +1,29 @@
+2026-02-25 13:28:51.561 | WARNING  | app.ml.forecasting:<module>:18 - Prophet not installed. Using fallback forecasting.
+2026-02-25 13:28:51.561 | WARNING  | app.ml.forecasting:<module>:25 - XGBoost not installed. Using fallback forecasting.
+2026-02-25 13:28:51.562 | WARNING  | app.ml.churn_model:<module>:18 - LightGBM not installed. Using fallback churn model.
+2026-02-25 13:28:51.562 | WARNING  | app.ml.churn_model:<module>:25 - SHAP not installed. Feature explanations unavailable.
+
+============================================================
+  BizIntel 360 - ML Model Training & Predictions
+============================================================
+
+📦 Org ID: a38d1a6c-66a7-4612-b51b-7bf9d8c5dd57
+
+📈 Running Sales Forecasting Model...
+   ✓ Found 2 completed order items
+   ✓ Generated 60 predictions
+Starting to insert predictions...
+   ✅ Inserted 60 forecast records into database
+
+⚠️ Running Customer Churn Prediction Model...
+   ✓ Found 20 customers and 135 orders
+   ✓ Churn predicted for 20 customers
+   ✅ Inserted 20 churn records into database
+
+📦 Generating Stock Alerts...
+   ✅ Generated 0 inventory alerts
+
+============================================================
+  ✅ ALL ML PROCESSES COMPLETED
+============================================================
+
